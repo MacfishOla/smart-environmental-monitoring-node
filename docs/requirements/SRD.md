@@ -88,3 +88,33 @@ Example:
 Node: TEMP-001
 Temperature: 29.4 C
 Status: OK
+
+## FR-008 — Generic Gateway Connectivity
+
+The local monitoring station shall provide a generic wireless gateway capable of receiving data from multiple independent sensor nodes.
+
+The gateway architecture shall not be dependent on a fixed number or fixed type of sensor nodes.
+
+New node types should be capable of being introduced without requiring a fundamental redesign of the local monitoring station.
+
+## FR-009 — Node Identification
+
+Each node shall possess a unique logical identifier.
+
+The gateway shall use the node identifier to distinguish measurements originating from different nodes.
+
+## FR-010 — Extensible Communication Protocol
+
+The communication protocol shall define a common measurement structure that allows different node types to communicate with the same gateway.
+
+The protocol shall support future sensor types without requiring a new communication architecture for each sensor.
+
+## FR-011 — Wireless Technology Abstraction
+
+The application-level communication architecture shall be separated from the underlying wireless transport where practical.
+
+This shall allow the wireless technology to be changed or expanded without requiring major changes to the measurement-processing architecture.
+
+## FR-012 — Gateway Scalability
+
+The gateway shall be designed to support the addition of future sensor nodes without requiring replacement of the local monitoring station.

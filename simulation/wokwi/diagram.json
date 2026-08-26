@@ -1,0 +1,44 @@
+{
+    "version": 1,
+    "author": "Alexander Olatunji",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "wokwi-arduino-uno",
+            "id": "uno",
+            "top": 0,
+            "left": 0,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-ntc-temperature-sensor",
+            "id": "ntc",
+            "top": -20,
+            "left": 260,
+            "attrs": {
+                "temperature": "25",
+                "beta": "3950"
+            }
+        }
+    ],
+    "connections": [
+        [
+            "ntc:VCC",
+            "uno:5V",
+            "red",
+            []
+        ],
+        [
+            "ntc:GND",
+            "uno:GND.1",
+            "black",
+            []
+        ],
+        [
+            "ntc:OUT",
+            "uno:A0",
+            "green",
+            []
+        ]
+    ]
+}
